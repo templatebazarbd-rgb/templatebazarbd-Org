@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template Bazar BD - বাংলাদেশের সেরা ওয়েবসাইট টেম্পলেট মার্কেটপ্লেস</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-500: #0066FF;
+            --primary-600: #0052CC;
+            --primary-400: #3385FF;
+            --primary-700: #003D99;
+            --secondary-500: #10B981;
+            --secondary-600: #059669;
+            --accent-500: #F59E0B;
+            --accent-600: #D97706;
+            --gray-50: #F9FAFB;
+            --gray-100: #F3F4F6;
+            --gray-200: #E5E7EB;
+            --gray-300: #D1D5DB;
+            --gray-400: #9CA3AF;
+            --gray-500: #6B7280;
+            --gray-600: #4B5563;
+            --gray-700: #374151;
+            --gray-800: #1F2937;
+            --gray-900: #111827;
+            --error: #EF4444;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --info: #3B82F6;
+        }
+
+        body.lang-bn {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+        body.lang-en {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Ensure numbers/English text in BN mode use Poppins as per PRD */
+        .lang-bn input, 
+        .lang-bn button, 
+        .lang-bn .price,
+        .lang-bn .en-text {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(8px);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            400: '#3385FF',
+                            500: '#0066FF',
+                            600: '#0052CC',
+                            700: '#003D99',
+                        },
+                        secondary: {
+                            500: '#10B981',
+                            600: '#059669',
+                        },
+                        accent: {
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        },
+                        error: '#EF4444',
+                    }
+                }
+            }
+        }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0"
+  }
+}
+</script>
+</head>
+<body class="lang-bn bg-[#F9FAFB]">
+    <div id="root"></div>
+</body>
+</html>
